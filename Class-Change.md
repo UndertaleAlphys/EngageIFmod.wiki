@@ -1,4 +1,4 @@
-## Class and Promotion System Overview  
+## Class Change System Overview  
 
 ### Class Level Caps
 - **Base Classes**: Max Level **20**
