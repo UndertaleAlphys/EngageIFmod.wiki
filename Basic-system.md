@@ -24,6 +24,9 @@
 - **Chain Attack Hit Rate**  
   `100`
 
+- **Weapon Advantage**  
+  `Unit grants +20 Hit and +20 Avo, deals +2 Dmg and takes -2 dmg if they have advantage of weapon`
+
 ---
 
 # Follow-Up Mechanics
