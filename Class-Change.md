@@ -31,6 +31,8 @@
 - If **level < 20**: Can reclass into a **Base** or **Special** class.
 - If **level ≥ 20**: Can reclass into an **Advanced** or **Special** class.
 
+---
+
 ### Other Info
 - Units **cannot reclass into the same class** they are currently in.
 - If a unit has already reached the **max level** of the new class after reclassing, they will **immediately learn** that class’s skill.
